@@ -39,6 +39,13 @@ cors_proxy.createServer({
     // 'x-forwarded-proto',
     // 'x-forwarded-port',
   ],
+  setHeaders: {
+    'referer': 'https://www.swiggy.com/',
+    'origin': 'https://www.swiggy.com',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36',
+    'accept': 'application/json',
+    'accept-language': 'en-IN,en;q=0.9',
+  },
   redirectSameOrigin: true,
   httpProxyOptions: {
     // Do not add X-Forwarded-For, etc. headers, because Heroku already adds it.
